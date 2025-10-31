@@ -1,12 +1,10 @@
-﻿// InternalCombustionEngine.cpp : Этот файл содержит функцию "main". Здесь начинается и заканчивается выполнение программы.
-//
-
-#include <iostream>
+﻿#include <iostream>
 #include <string>
 
 #include "Engine.h"
+#include "TestEngine.h"
 
-double readAmbientTemperature() {
+static double readAmbientTemperature() {
     double temperature;
     std::cout << "Enter ambient temperature (C): ";
     std::cin >> temperature;
@@ -18,16 +16,16 @@ double readAmbientTemperature() {
     return temperature;
 }
 
-int main()
-{
+int main() {
     try {
         std::cout << "Internal Combustion Engine Test Stand" << std::endl;
         std::cout << "=====================================" << std::endl;
 
         double ambientTemp = readAmbientTemperature();
-        std::cout << "Ambient temperature set to: " << ambientTemp << " C" << std::endl;
+        std::cout << "\nAmbient temperature set to: " << ambientTemp << " C" << std::endl;
 
-        // TODO: Создать двигатель и запустить тесты
+        testTorqueCurve();
+        testEngineUpdate(ambientTemp);
 
         std::cout << "Simulation completed successfully!" << std::endl;
 

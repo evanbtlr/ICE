@@ -51,6 +51,21 @@
     <ClCompile Include="Engine.cpp">
       <Filter>Исходные файлы\core</Filter>
     </ClCompile>
+    <ClCompile Include="SimulationResult.cpp">
+      <Filter>Исходные файлы\core</Filter>
+    </ClCompile>
+    <ClCompile Include="SimulationConfig.cpp">
+      <Filter>Исходные файлы\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="SimulationLogger.cpp">
+      <Filter>Исходные файлы\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="DefaultEngineConfig.cpp">
+      <Filter>Исходные файлы\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="TestEngine.cpp">
+      <Filter>Исходные файлы\tests</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="TorqueCurve.h">
@@ -61,6 +76,21 @@
     </ClInclude>
     <ClInclude Include="Engine.h">
       <Filter>Файлы заголовков\core</Filter>
+    </ClInclude>
+    <ClInclude Include="SimulationResult.h">
+      <Filter>Файлы заголовков\core</Filter>
+    </ClInclude>
+    <ClInclude Include="SimulationConfig.h">
+      <Filter>Файлы заголовков\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="SimulationLogger.h">
+      <Filter>Файлы заголовков\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="DefaultEngineConfig.h">
+      <Filter>Файлы заголовков\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="TestEngine.h">
+      <Filter>Файлы заголовков\tests</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
