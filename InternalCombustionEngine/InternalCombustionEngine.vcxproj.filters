@@ -13,10 +13,54 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
+    <Filter Include="Исходные файлы\core">
+      <UniqueIdentifier>{a4aab940-9aa1-4383-a691-2d68ae142287}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\engines">
+      <UniqueIdentifier>{a4c5568b-1764-448b-ac77-f68ebc105a55}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\tests">
+      <UniqueIdentifier>{5544f699-b7c8-4ec8-a0d3-c56101fd4041}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\utils">
+      <UniqueIdentifier>{39fbea23-8589-43fe-820c-3b08f886963a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы заголовков\core">
+      <UniqueIdentifier>{3e35e952-7243-4a45-aa7d-33a4c82e4a4f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы заголовков\engines">
+      <UniqueIdentifier>{4030b38e-5263-409e-8152-1e445cd9e158}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы заголовков\tests">
+      <UniqueIdentifier>{46e97dcf-14b7-45bd-8884-9235b0e5477b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Файлы заголовков\utils">
+      <UniqueIdentifier>{6bb827d7-0540-4c2a-a583-eefddc6d2dd0}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="InternalCombustionEngine.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
+    <ClCompile Include="TorqueCurve.cpp">
+      <Filter>Исходные файлы\core</Filter>
+    </ClCompile>
+    <ClCompile Include="EngineState.cpp">
+      <Filter>Исходные файлы\core</Filter>
+    </ClCompile>
+    <ClCompile Include="Engine.cpp">
+      <Filter>Исходные файлы\core</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="TorqueCurve.h">
+      <Filter>Файлы заголовков\core</Filter>
+    </ClInclude>
+    <ClInclude Include="EngineState.h">
+      <Filter>Файлы заголовков\core</Filter>
+    </ClInclude>
+    <ClInclude Include="Engine.h">
+      <Filter>Файлы заголовков\core</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
