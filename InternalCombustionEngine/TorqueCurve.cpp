@@ -56,7 +56,7 @@ double TorqueCurve::getMaxVelocity() const {
     return m_points.back().first;
 }
 
-NearestPoints TorqueCurve::findNearestPoints(double velocity) const {
+TorqueCurve::NearestPoints TorqueCurve::findNearestPoints(double velocity) const {
     ensureNotEmpty();
 
     // »щем первую точку, где скорость >= заданной

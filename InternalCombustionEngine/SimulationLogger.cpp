@@ -25,15 +25,15 @@ bool SimulationLogger::exportToCSV(const std::string& filename) const {
     }
 
     // Заголовок CSV
-    file << "Time,Velocity,Temperature,Torque,Power\n";
+    file << "Time;Velocity;Temperature;Torque;Power;\n";
 
     // Данные
     for (const auto& snapshot : m_snapshots) {
-        file << snapshot.time << ","
-            << snapshot.velocity << ","
-            << snapshot.temperature << ","
-            << snapshot.torque << ","
-            << snapshot.power << "\n";
+        file << snapshot.time << ";"
+            << snapshot.velocity << ";"
+            << snapshot.temperature << ";"
+            << snapshot.torque << ";"
+            << snapshot.power << ";\n";
     }
 
     file.close();

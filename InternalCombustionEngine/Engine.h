@@ -1,7 +1,6 @@
 #pragma once
 
 #include "EngineState.h"
-#include "SimulationResult.h"
 
 #include <utility>
 

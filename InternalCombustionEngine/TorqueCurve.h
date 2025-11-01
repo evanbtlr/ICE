@@ -3,16 +3,7 @@
 #include <vector>
 #include <utility>
 
-struct NearestPoints {
-    size_t left;
-    size_t right;
 
-    NearestPoints() = default;
-
-    NearestPoints(size_t l, size_t r) 
-        : left(l), right(r) {
-    }
-};
 
 class TorqueCurve {
 
@@ -41,6 +32,18 @@ public:
     bool isEmpty() const { return m_points.empty(); }
     size_t size() const { return m_points.size(); }
 
+public:
+    struct NearestPoints {
+        size_t left;
+        size_t right;
+
+        NearestPoints() = default;
+
+        NearestPoints(size_t l, size_t r)
+            : left(l), right(r) {
+        }
+    };
+
     /// <summary>
     /// Поиск соседних точек для интерполяции
     /// </summary>
@@ -51,6 +54,5 @@ public:
 private:
     void validatePoint(double velocity, double torque) const;
     void ensureNotEmpty() const;
-
 };
 

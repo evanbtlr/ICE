@@ -1,41 +1,17 @@
-﻿#include <iostream>
-#include <string>
-
-#include "Engine.h"
-#include "TestEngine.h"
-
-static double readAmbientTemperature() {
-    double temperature;
-    std::cout << "Enter ambient temperature (C): ";
-    std::cin >> temperature;
-
-    if (!std::cin) {
-        throw std::runtime_error("Invalid temperature input");
-    }
-
-    return temperature;
-}
+﻿#include "Application.h"
+#include "ResultPrinter.h"
 
 int main() {
     try {
-        std::cout << "Internal Combustion Engine Test Stand" << std::endl;
-        std::cout << "=====================================" << std::endl;
-
-        double ambientTemp = readAmbientTemperature();
-        std::cout << "\nAmbient temperature set to: " << ambientTemp << " C" << std::endl;
-
-        testTorqueCurve();
-        testEngineUpdate(ambientTemp);
-
-        std::cout << "Simulation completed successfully!" << std::endl;
-
+        Application app;
+        app.run();
     }
     catch (const std::exception& e) {
-        std::cerr << "Error: " << e.what() << std::endl;
+        ResultPrinter::printError(e.what());
         return 1;
     }
     catch (...) {
-        std::cerr << "Unknown error occurred" << std::endl;
+        ResultPrinter::printError("Unknown error occurred");
         return 1;
     }
 

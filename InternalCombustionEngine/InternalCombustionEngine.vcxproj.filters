@@ -63,8 +63,26 @@
     <ClCompile Include="DefaultEngineConfig.cpp">
       <Filter>Исходные файлы\utils</Filter>
     </ClCompile>
-    <ClCompile Include="TestEngine.cpp">
+    <ClCompile Include="CombustionEngine.cpp">
+      <Filter>Исходные файлы\engines</Filter>
+    </ClCompile>
+    <ClCompile Include="EngineFactory.cpp">
+      <Filter>Исходные файлы\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="TestStand.cpp">
       <Filter>Исходные файлы\tests</Filter>
+    </ClCompile>
+    <ClCompile Include="OverheatTestStand.cpp">
+      <Filter>Исходные файлы\tests</Filter>
+    </ClCompile>
+    <ClCompile Include="MaxPowerTestStand.cpp">
+      <Filter>Исходные файлы\tests</Filter>
+    </ClCompile>
+    <ClCompile Include="ResultPrinter.cpp">
+      <Filter>Исходные файлы\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="Application.cpp">
+      <Filter>Исходные файлы</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -89,8 +107,26 @@
     <ClInclude Include="DefaultEngineConfig.h">
       <Filter>Файлы заголовков\utils</Filter>
     </ClInclude>
-    <ClInclude Include="TestEngine.h">
+    <ClInclude Include="CombustionEngine.h">
+      <Filter>Файлы заголовков\engines</Filter>
+    </ClInclude>
+    <ClInclude Include="EngineFactory.h">
+      <Filter>Файлы заголовков\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="TestStand.h">
       <Filter>Файлы заголовков\tests</Filter>
+    </ClInclude>
+    <ClInclude Include="OverheatTestStand.h">
+      <Filter>Файлы заголовков\tests</Filter>
+    </ClInclude>
+    <ClInclude Include="MaxPowerTestStand.h">
+      <Filter>Файлы заголовков\tests</Filter>
+    </ClInclude>
+    <ClInclude Include="ResultPrinter.h">
+      <Filter>Файлы заголовков\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Application.h">
+      <Filter>Файлы заголовков</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
